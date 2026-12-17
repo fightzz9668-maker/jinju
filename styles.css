@@ -129,7 +129,7 @@ svg{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:-
 }
 .hero-bg{
   position:absolute;inset:0;z-index:-2;
-  background:url("images/hero.jpg") center/cover no-repeat;
+  background:url("images/real-lobby.jpg") center/cover no-repeat;
   animation:heroZoom 18s ease-out forwards;
 }
 @keyframes heroZoom{from{transform:scale(1.06)}to{transform:scale(1)}}
@@ -223,6 +223,23 @@ svg{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:-
 }
 .quickbar-inner p{margin:0;display:flex;align-items:center;gap:8px}
 .quickbar-inner span{color:var(--gold-dim);font-size:.7rem}
+
+/* ---------- Real shop photos ---------- */
+.section-photos{padding-top:clamp(48px,7vw,84px)}
+.photo-grid{align-items:stretch}
+.photo-card{
+  margin:0;overflow:hidden;border-radius:18px;
+  border:1px solid var(--line-soft);
+  background:linear-gradient(160deg,var(--panel),#101013 70%);
+  transition:border-color .22s,transform .22s,box-shadow .22s;
+}
+.photo-card:hover{border-color:rgba(212,175,55,.34);transform:translateY(-3px);box-shadow:var(--shadow)}
+.photo-card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#111}
+.photo-card figcaption{padding:16px 18px 18px;display:grid;gap:6px}
+.photo-card figcaption strong{font-size:.96rem;color:var(--gold-2);letter-spacing:-0.02em}
+.photo-card figcaption span{font-size:.86rem;color:var(--muted);line-height:1.65}
+.inline-link{color:var(--gold-2);border-bottom:1px solid rgba(212,175,55,.4)}
+.inline-link:hover{color:#f4e4b0}
 
 /* ---------- Sections ---------- */
 .section{padding:clamp(58px,8.5vw,110px) 0}
@@ -483,7 +500,7 @@ svg{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:-
 }
 .guide-hero::before{
   content:"";position:absolute;inset:0;z-index:-2;
-  background:url("images/interior.jpg") center 30%/cover no-repeat;
+  background:url("images/real-hall.jpg") center 30%/cover no-repeat;
 }
 .guide-hero::after{
   content:"";position:absolute;inset:0;z-index:-1;

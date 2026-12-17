@@ -2,4 +2,4 @@ User-agent: *
 Allow: /sitemap.xml
 Allow: /
 
-Sitemap: https://fightzz9668-maker.github.io/hwangje-aroma-jinju/sitemap.xml
+Sitemap: https://fightzz9668-maker.github.io/jinju/sitemap.xml
