@@ -580,14 +580,14 @@ svg{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:-
 .pick h3{margin:0 0 8px;font-size:.98rem;color:var(--gold-2)}
 .pick p{margin:0;font-size:.88rem;color:var(--muted);line-height:1.7}
 
-.timeline{margin:22px 0;display:grid;gap:0;border-left:1px solid rgba(212,175,55,.25);padding-left:22px}
-.timeline li{position:relative;padding:0 0 20px}
-.timeline li::before{
+.prose .timeline{margin:22px 0;display:grid;gap:0;border-left:1px solid rgba(212,175,55,.25);padding-left:22px}
+.prose .timeline li{position:relative;padding:0 0 20px}
+.prose .timeline li::before{
   content:"";position:absolute;left:-27px;top:.6em;width:9px;height:9px;border-radius:50%;
   background:var(--gold);box-shadow:0 0 0 4px rgba(212,175,55,.12);
 }
-.timeline strong{display:block;color:var(--ink);font-size:.96rem;margin-bottom:2px}
-.timeline span{font-size:.9rem;color:var(--muted)}
+.prose .timeline strong{display:block;color:var(--ink);font-size:.96rem;margin-bottom:2px}
+.prose .timeline span{font-size:.9rem;color:var(--muted)}
 
 .guide-next{
   margin-top:clamp(48px,7vw,72px);padding:26px 26px;border-radius:18px;
