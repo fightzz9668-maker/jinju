@@ -239,6 +239,20 @@ svg{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:-
 .photo-card figcaption{padding:16px 18px 18px;display:grid;gap:6px}
 .photo-card figcaption strong{font-size:.96rem;color:var(--gold-2);letter-spacing:-0.02em}
 .photo-card figcaption span{font-size:.86rem;color:var(--muted);line-height:1.65}
+
+/* ---------- Course menu board ---------- */
+.menu-board{
+  margin:0 auto clamp(30px,4.5vw,48px);max-width:620px;
+  border-radius:18px;border:1px solid var(--line);
+  background:linear-gradient(160deg,var(--panel),#101013 70%);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.menu-board picture{display:block}
+.menu-board img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#0a0a0b}
+.menu-board figcaption{padding:18px 20px 20px;display:grid;gap:6px;border-top:1px solid var(--line-soft)}
+.menu-board figcaption strong{font-size:.98rem;color:var(--gold-2);letter-spacing:-0.02em}
+.menu-board figcaption span{font-size:.86rem;color:var(--muted);line-height:1.65}
+@media (max-width:640px){.menu-board{max-width:100%}}
 .inline-link{color:var(--gold-2);border-bottom:1px solid rgba(212,175,55,.4)}
 .inline-link:hover{color:#f4e4b0}
 
