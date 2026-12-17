@@ -504,7 +504,7 @@ svg{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:-
 }
 .guide-hero::after{
   content:"";position:absolute;inset:0;z-index:-1;
-  background:linear-gradient(95deg,rgba(8,8,10,.96),rgba(8,8,10,.84) 55%,rgba(8,8,10,.6));
+  background:linear-gradient(95deg,rgba(8,8,10,.94),rgba(8,8,10,.8) 55%,rgba(8,8,10,.5));
 }
 .breadcrumb{font-size:.8rem;color:#8e887d;margin:0 0 18px;letter-spacing:-0.01em}
 .breadcrumb a{color:#bcb6aa}
