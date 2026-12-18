@@ -7,6 +7,11 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://fightzz9668-maker.github.io/jinju/images/jinju-hwangje-aroma-massage-welcome.png</image:loc>
+      <image:title>진주마사지 황제아로마마사지 안내 배너</image:title>
+      <image:caption>황제아로마마사지 진주 하대동 매장 안내 — 매일 12:00~04:00, 055-753-4789, 1인 1실, 연중무휴</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://fightzz9668-maker.github.io/jinju/images/jinju-hwangje-aroma-massage-menu.png</image:loc>
       <image:title>진주 하대동 황제아로마마사지 코스 가격표 메뉴판</image:title>
       <image:caption>타이·아로마·크림 마사지 60분·90분과 120분 코스 요금, 현금·이체 할인가와 카드 정상가 안내</image:caption>
